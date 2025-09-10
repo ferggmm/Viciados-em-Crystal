@@ -11,6 +11,8 @@
 \usepackage{wrapfig}
 \usepackage{amsmath}
 \usepackage{makeidx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{inconsolata}
 
 %%% Margenes
 \setlength{\columnsep}{0.25in}    % default=10pt
@@ -30,7 +32,7 @@
 %%% Encabezado y pie de pagina
 \pagestyle{fancy}
 \fancyhead[LO]{\textbf{\title}}
-\fancyhead[C]{\leftmark\ -\ \rightmark}
+%\fancyhead[C]{\leftmark\ -\ \rightmark}
 \fancyhead[RO]{Page \thepage\ of \pageref{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
 \fancyfoot{}
@@ -41,36 +43,87 @@
 	{%\lstset{	numbers=none, frame=lines, basicstyle=\small\ttfamily, }%
 	 \csname lst@SetFirstLabel\endcsname}
 	{\csname lst@SaveFirstLabel\endcsname}
-\lstset{% general command to set parameter(s)
-	language=C++, basicstyle=\small\ttfamily, keywordstyle=\slshape,
-	emph=[1]{tipo,usa}, emphstyle={[1]\sffamily\bfseries},
-	morekeywords={tint,forn,forsn,fore},
-	basewidth={0.47em,0.40em},
-	columns=fixed, fontadjust, resetmargins, xrightmargin=5pt, xleftmargin=15pt,
-	flexiblecolumns=false, tabsize=2, breaklines,	breakatwhitespace=false, extendedchars=true,
-	numbers=left, numberstyle=\tiny, stepnumber=1, numbersep=9pt,
-	frame=l, framesep=3pt,
-    basicstyle=\ttfamily,
-    keywordstyle=\color{darkblue}\ttfamily,
-    stringstyle=\color{magenta}\ttfamily,
-    commentstyle=\color{RedOrange}\ttfamily,
-    morecomment=[l][\color{OliveGreen}]{\#}
+
+
+\newcommand\digitstyle{\color{Red}}
+\makeatletter
+\newcommand{\processDigit}[1]{\ifnum\lst@mode=\lst@Pmode\relax{\digitstyle #1}\else#1\fi}
+\makeatother
+\lstset{literate=
+	{0}{{{\processDigit{0}}}}1
+	{1}{{{\processDigit{1}}}}1
+	{2}{{{\processDigit{2}}}}1
+	{3}{{{\processDigit{3}}}}1
+	{4}{{{\processDigit{4}}}}1
+	{5}{{{\processDigit{5}}}}1
+	{6}{{{\processDigit{6}}}}1
+	{7}{{{\processDigit{7}}}}1
+	{8}{{{\processDigit{8}}}}1
+	{9}{{{\processDigit{9}}}}1,
+	morestring=[b]",
+	morestring=[b]',
+	morecomment=[l]//
 }
 
 \lstdefinestyle{C++}{
-	language=C++, basicstyle=\small\ttfamily, keywordstyle=\slshape,
-	emph=[1]{tipo,usa,tipo2}, emphstyle={[1]\sffamily\bfseries},
-	morekeywords={tint,forn,forsn,fore},
+	language=C++,
+	basicstyle=\small\ttfamily,
+	%emph=[1]{tipo,usa,tipo2}, emphstyle={[1]\ttfamily\bfseries},
 	basewidth={0.47em,0.40em},
 	columns=fixed, fontadjust, resetmargins, xrightmargin=5pt, xleftmargin=15pt,
 	flexiblecolumns=false, tabsize=2, breaklines,	breakatwhitespace=false, extendedchars=true,
 	numbers=left, numberstyle=\tiny, stepnumber=1, numbersep=9pt,
 	frame=l, framesep=3pt,
-    basicstyle=\ttfamily,
-    keywordstyle=\color{darkblue}\ttfamily,
-    stringstyle=\color{magenta}\ttfamily,
-    commentstyle=\color{RedOrange}\ttfamily,
-    morecomment=[l][\color{OliveGreen}]{\#}
+	stringstyle = \color{Sepia}\ttfamily,
+	commentstyle = \color{Salmon}\ttfamily,
+	keywordstyle=\slshape,
+   	keywordstyle = {\color{RedViolet}\ttfamily\bfseries},%r
+	keywordstyle = [2]{\color{Violet}\ttfamily\bfseries},%r
+	keywordstyle = [3]{\color{Bittersweet}\ttfamily\bfseries},%r
+	keywordstyle = [4]{\color{RoyalBlue}\ttfamily\bfseries},
+	keywordstyle = [5]{\color{Emerald}\ttfamily\bfseries},%r
+	keywordstyle = [6]{\color{Brown}},%r
+	keywordstyle = [7]{\color{Emerald}},%r
+	otherkeywords = {},
+	morekeywords = {
+		decltype, ostream, istream, basic_ostream, done, fi, printf, constexpr, then, uint32_t
+	},
+	morekeywords = [2] {
+		map, vi, vector, function, queue, stack, set, multiset, pair, first, second, deque, unordered_map, unordered_set,
+		numeric_limits, bitset, array, string, iterator, optional
+	},
+	morekeywords = [3] { 
+        	fore, LOCAL, LogN, 2D,
+	        A, B, C, D, E, F, G, H, I, J, K, L, M,
+	        N, O, P, Q, R, S, T, U, V, W, X, Y, Z,
+	        OverEdges, Args, Iter, Complex, ALPHA, MAX, QUERIES, UPDATES
+    	},
+   	morekeywords = [4] { 
+	        Dsu, MonotoneQueue, Stack, Queue, Sparse, Query, StaticDynamic, Black, Range, 
+	        DisjointIntervals, Interval, ITree, CustomHash, OrderedTree, Fenwick, Dyn, Seg, Lazy, Per, Wav, Fun, LiChao, Treap, PerTreap, Node, Splay, Mat, LinkCut,
+	        TwoSat, Dinic, Edge, Mcmf, HopcroftKarp, Hungarian, 
+	        KmpAutomaton, Hash, Hashing, SuffixArray, SuffixAutomaton, AhoCorasick, Eertree, 
+	        DynamicHull, Line, Pt, Cir, Poly, Radial, Update, KDTree,
+	        XorBasis, Num, Berlekamp, Lagrange, FFT, NTT, FWHT, Modular, Big, Blossom,
+	        Mint, DynamicConnectivity, Frac
+   	 },
+	morekeywords = [5] { 
+		lli, pii
+	},
+	morekeywords = [6]{
+		eq(, neq(, geq(, ge(, le(, leq(,
+		LLONG_MIN, LLONG_MAX, LL, NULL, 
+		ON, IN, OUT, OVERLAP, INF, BLOCK, EPS, LIM, PI, inf
+	},
+	morekeywords = [7] {
+		eb, pb, iterator, begin, end, rbegin, rend, at, assign, insert, erase, swap, clear, assert, reverse,
+		emplace, emplace_back, emplace_front, top, push, push_back, push_front, pop, pop_back, pop_front, front, back, empty, resize, all, sz, rank, kth, size, reserve, find, count, less, greater, nth_element, partial_sum, iota,
+		__builtin_popcount, __builtin_parity, __builtin_clz, __builtin_ctz, shuffle, __builtin_bswap64, 
+		cos, sin, sqrtl, acos, min, max, abs, fabs, hypot, lower_bound, upper_bound, __lg, gcd, lcm, 
+		make_pair, uniform_int_distribution, 
+		run, go, test, random, diff, open,
+		ff, ss, chmin, chmax,
+	}
 }
 
 %%% Macros
@@ -80,6 +133,6 @@
 \def\nbcoment#1{\begin{small}\textbf{#1}\end{small}}
 \newcommand{\comb}[2]{\left( \begin{array}{c} #1 \\ #2 \end{array}\right)}
 \def\complexity#1{\texorpdfstring{$\mathcal{O}(#1)$}{O(#1)}}
- \newcommand\cppfile[2][]{
-\lstinputlisting[style=C++,linerange={#1}]{#2}
+ \newcommand\cppfile[1]{
+\lstinputlisting[style=C++]{#1}
 }

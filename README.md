@@ -1,7 +1,7 @@
-# El vasito #
+# Nombre pendiente #
 
-ICPC Team Notebook. Team "UNC - Gracias Demetrio".
+ICPC Team Notebook. Team "Nombre pendiente".
 
 ## Compile
-``pdflatex vasito.tex``
+``pdflatex undefined.tex``
 
