@@ -13,6 +13,8 @@
 \usepackage{makeidx}
 \usepackage[dvipsnames]{xcolor}
 \usepackage{inconsolata}
+\usepackage{fontspec}
+\setmonofont{inconsolata}
 
 %%% Margenes
 \setlength{\columnsep}{0.25in}    % default=10pt
@@ -63,6 +65,7 @@
 	morestring=[b]",
 	morestring=[b]',
 	morecomment=[l]//
+	literate={ }{{\ }}1
 }
 
 \lstdefinestyle{C++}{

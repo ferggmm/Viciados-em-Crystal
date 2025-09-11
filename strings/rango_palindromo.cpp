@@ -1,4 +1,4 @@
-//Query en O(1): es palindromo [l,r]?
+//Query en O(1): es palíndromo [l,r]?
 bool is_palindrome(const string& s, const vector<vector<int>>& pal, int l, int r) {
     int len = r - l + 1;
     int mid = (l + r) / 2;
