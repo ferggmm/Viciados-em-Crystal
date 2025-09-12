@@ -113,6 +113,46 @@
 \subsection{Hashing}
 \cppfile{strings/hashing.cpp}
 
+\section{Dynamic programming}
+\subsection{Knapsack top-down}
+\cppfile{dp/knapsack_td.cpp}
+\subsection{Knapsack bottom-top}
+\cppfile{dp/knapsack_bt.cpp}
+\subsection{Knapsack 01}
+\cppfile{dp/knapsack_01.cpp}
+\subsection{DP paths}
+\cppfile{dp/dp_path.cpp}
+\subsection{DP paths with blocks}
+\cppfile{dp/dp_blocks.cpp}
+\subsection{Coins top-down}
+\cppfile{dp/coins_td.cpp}
+\subsection{Coins bottom-top}
+\cppfile{dp/coins_bt.cpp}
+\subsection{DP with bitmasking}
+\cppfile{dp/dp_bitmask.cpp}
+\subsection{DP on cuts}
+\cppfile{dp/dp_cut.cpp}
+\subsection{Digit dp}
+\cppfile{dp/digit_dp.cpp}
+\subsection{Matrix chain multiplication}
+\cppfile{dp/matrix_chain_mult.cpp}
+\subsection{Matrix exponentiation}
+\cppfile{dp/matrix_expo.cpp}
+\subsection{Broken profile}
+\cppfile{dp/broken_profile.cpp}
+\subsection{Steiner}
+\cppfile{dp/steiner.cpp}
+\subsection{Convex hull trick}
+\cppfile{dp/convex_trick.cpp}
+\subsection{Divide and conquerer}
+\cppfile{dp/d&c.cpp}
+\subsection{SOS}
+\cppfile{dp/sos_dp.cpp}
+\subsection{Inverse SOS}
+\cppfile{dp/inverse_sos.cpp}
+\subsection{Knuth}
+\cppfile{dp/knuth.cpp}
+
 \section{Graphs}
 \subsection{Dijsktra}
 \cppfile{graphs/dijkstra.cpp}
@@ -150,8 +190,6 @@
 \cppfile{graphs/euler_tour.cpp}
 \subsection{Euler tour + HDL + LCA}
 \cppfile{graphs/euler_tour_charged.cpp}
-\subsection{Two sat}
-\cppfile{graphs/two_sat.cpp}
 
 \section{Flows}
 \subsection{Dinitz}
@@ -167,6 +205,205 @@
 \subsection{Blossom}
 \cppfile{flows/blossom.cpp}
 
+\section{Modular arithmetic}
+\subsection{Operations}
+\cppfile{modular/operations.cpp}
+
+\section{Maths}
+\subsection{Basic}
+\subsubsection{Constants}
+\cppfile{maths/constant.cpp}
+\subsubsection{Vector operations}
+\cppfile{maths/Operaciones_vectoriales.cpp}
+\subsubsection{Point-point}
+$d = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}$ 
+\cppfile{maths/punto–punto.cpp}
+\subsubsection{Point-line (infinite)}
+$d = \frac{\left| (B - A) \times (P - A) \right|}{\| B - A \|}$
+\cppfile{maths/Punto–recta (infinita).cpp}
+\subsubsection{Point-segment}
+\cppfile{maths/Punto–segmento.cpp}
+\subsubsection{Segment-segment}
+\cppfile{maths/Segmento–segmento.cpp}
+\subsubsection{Point-circle}
+$d = \left| \, \| P - O \| - r \, \right|$
+\cppfile{maths/Punto–circulo.cpp}
+\subsubsection{Point-plane (3D)}
+$d = \frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}$
+\cppfile{maths/Punto–plano (3D).cpp}
+\subsubsection{Manhattan}
+\cppfile{maths/l1 – Manhattan.cpp}
+\subsubsection{Ecuclidiana}
+\cppfile{maths/L2 – Euclidiana (linea recta).cpp}
+\subsubsection{Chebyshev}
+\cppfile{maths/Chebyshev.cpp}
+\subsubsection{3D distance}
+\cppfile{maths/3D (analogas).cpp}
+\subsection{Simplex}
+\cppfile{maths/Simplex.cpp}
+\subsection{Fpow}
+\cppfile{maths/Fpow.cpp}
+\subsection{Fraction}
+\cppfile{maths/Fraction.cpp}
+\subsection{Gauss-jordan}
+\cppfile{maths/Gauss jordan.cpp}
+\subsection{Modular multiplication}
+\cppfile{maths/Modular multiplication.cpp}
+\subsection{Modular}
+\cppfile{maths/Modular.cpp}
+\subsection{Xor basis}
+\cppfile{maths/Xor basis.cpp}
+\subsection{Polynomials}
+\subsubsection{Lagrange}
+\cppfile{maths/Lagrange.cpp}
+\subsubsection{NTT}
+\cppfile{maths/NTT.cpp}
+\subsubsection{Polynomial}
+\cppfile{maths/Polynomial.cpp}
+\subsubsection{Primitive root}
+\cppfile{maths/Primitive root.cpp}
+\subsubsection{Berlekamp Massey}
+\cppfile{maths/Berlekamp Massey.cpp}
+\subsubsection{Fast Walsh Hadamard Transform}
+\cppfile{maths/Fast Walsh Hadamard Transform.cpp}
+\subsubsection{FFT}
+\cppfile{maths/FFT.cpp}
+\subsubsection{Lagrange NOT consecutive points}
+\cppfile{maths/Lagrange NOT consecutive points.cpp}
+\subsection{Combinatorics}
+\subsubsection{Luchas theorem}
+\cppfile{maths/lucas.cpp}
+\subsubsection{Catalan numbers}
+\cppfile{maths/catalan.cpp}
+\subsubsection{Choose}
+\cppfile{maths/choose.cpp}
+\subsubsection{Factorial mint}
+\cppfile{maths/fact_mint.cpp}
+\subsubsection{Factorial mod small prime}
+\cppfile{maths/fact_mod_small_prime.cpp}
+\subsubsection{Factorial}
+\cppfile{maths/fact.cpp}
+\subsubsection{Pascal}
+\cppfile{maths/pascal.cpp}
+\subsubsection{Stirling numbers 2}
+$s2(0, 0) = 1$, $s2(n, 0) = s2(0, n) = 0$ \\
+$s2(n, k) = s2(n -1,k-1) + k \cdot s2(n-1, k)$ \\
+
+$s2(n, k) = \frac{1}{k!} \sum_{i=0}^{k} (-1)^{i} \cdot {\binom {k}{i}} \cdot (k-i)^{n}$ \\
+\cppfile{maths/stirling_num_2.cpp}
+\subsection{Number theory}
+\subsubsection{GCD}
+\cppfile{maths/gcd.cpp}
+\subsubsection{LCM}
+\cppfile{maths/lcm.cpp}
+\subsubsection{Euclid}
+\cppfile{maths/euclid.cpp}
+\subsubsection{Chinese reminder theorem}
+\cppfile{maths/chinese_reminder.cpp}
+\subsubsection{Number of divisors}
+\cppfile{maths/no_divisors.cpp}
+\subsubsection{Factorial factors}
+\cppfile{maths/fact_factors.cpp}
+\subsubsection{Prime check}
+\cppfile{maths/is_prime.cpp}
+\subsubsection{Euler's totient}
+\cppfile{maths/totient_euler.cpp}
+\subsubsection{Matrix Fast pow}
+\cppfile{maths/matrix_fast_pow.cpp}
+\subsubsection{Divisors}
+\cppfile{maths/divisors.cpp}
+\subsubsection{Divisors sum sieve}
+\cppfile{maths/divisors_sum.cpp}
+\subsubsection{Number of divisors sieve}
+\cppfile{maths/sieve_no_divisors.cpp}
+\subsubsection{Sieve of Eratosthenes}
+\cppfile{maths/sieve.cpp}
+\subsubsection{Sieve of factors}
+\cppfile{maths/factors_sieve.cpp}
+\subsubsection{SQRT factorize}
+\cppfile{maths/sqrt_factor.cpp}
+\subsubsection{Miller-Rabin}
+\cppfile{maths/miller_rabin.cpp}
+\subsubsection{Phi sieve}
+\cppfile{maths/phi_sieve.cpp}
+\subsubsection{Phi}
+\cppfile{maths/phi.cpp}
+\subsubsection{Pollard Rho}
+\cppfile{maths/pollard_rho.cpp}
+\subsubsection{Inverse}
+\cppfile{maths/inverse.cpp}
+\subsubsection{Discrete log (BSGS)}
+\cppfile{maths/discrete_log.cpp}
+
+\section{Bits}
+\subsection{Basics}
+\cppfile{bits/basics.cpp}
+\subsection{Builtin}
+\cppfile{bits/builtin.cpp}
+\subsection{Bitset<M>}
+\cppfile{bits/bitset_m.cpp}
+
+\section{Geometry}
+\subsection{Radial order (CCW)}
+\cppfile{geometry/radial_order.cpp}
+\subsection{Sort along line}
+\cppfile{geometry/sort_along_line.cpp}
+\subsection{EPS/INF/PI}
+\cppfile{geometry/eps_inf_pi.cpp}
+\subsection{Circle}
+\subsubsection{Circle as object}
+\cppfile{geometry/circle.cpp}
+\subsubsection{Common circles area}
+\cppfile{geometry/common_area.cpp}
+\subsubsection{Distance point circle}
+\cppfile{geometry/distance_point_circle.cpp}
+\subsubsection{Minimum enclosing circle}
+\cppfile{geometry/min_enclosing_circ.cpp}
+\subsection{Lines and sgements}
+\subsubsection{Distance point lane}
+\cppfile{geometry/dist_point_line.cpp}
+\subsubsection{Distance point segment}
+\cppfile{geometry/dist_point_segment.cpp}
+\subsubsection{Distance segment}
+\cppfile{geometry/dist_segment.cpp}
+\subsubsection{Line sweep}
+\cppfile{geometry/line_sweep.cpp}
+\subsubsection{Line}
+\cppfile{geometry/line.cpp}
+\subsubsection{Projection}
+\cppfile{geometry/projection.cpp}
+\subsubsection{Segment}
+\cppfile{geometry/segment.cpp}
+\subsubsection{KD tree}
+\cppfile{geometry/KD_tree.cpp}
+\subsubsection{Point}
+\cppfile{geometry/point.cpp}
+\subsubsection{Angle between vectors}
+\cppfile{geometry/angle_vectors.cpp}
+\subsubsection{Closest pair of points}
+\cppfile{geometry/closest_points.cpp}
+\subsection{Half-plane intersection}
+\cppfile{geometry/half_plane_inter.cpp}
+\subsection{Polygon}
+\subsubsection{Polygon area}
+\cppfile{geometry/pol_are.cpp}
+\subsubsection{Polygon perimeter}
+\cppfile{geometry/pol_perimeter.cpp}
+\subsubsection{Convex hull}
+\cppfile{geometry/convex_hull.cpp}
+\subsubsection{Rotating calipers}
+\cppfile{geometry/rotating_calipers.cpp}
+\subsubsection{Cut polygon line}
+\cppfile{geometry/cut_pol_line.cpp}
+\subsubsection{Is convex?}
+\cppfile{geometry/is_convex.cpp}
+\subsubsection{Point in convex polygon}
+\cppfile{geometry/point_convex_pol.cpp}
+\subsubsection{Point in polygon}
+\cppfile{geometry/point_pol.cpp}
+\subsubsection{Common area circle polygon}
+\cppfile{geometry/common_area_circle_pol.cpp}
+
 \section{Game theory}
 \subsection{Grundy numbers}
 \cppfile{game_theory/grundy.cpp}
@@ -176,7 +413,6 @@
 \cppfile{game_theory/two.cpp}
 \subsubsection{Problem 3}
 \cppfile{game_theory/three.cpp}
-
 
 \section{Miscellaneous}
 \subsection{Reversed preffix}
